@@ -7,7 +7,7 @@ Ich studiere **Media Engineering** an der TH Nürnberg und verbinde Technik mit 
 - ab **Oktober 2027** ein **Pflichtpraktikum** (20 Wochen)
 
 ### Skills
-![Skills](https://skillicons.dev/icons?i=py,cpp,html,css,js,blender,qt&theme=light)
+![Skills](https://skillicons.dev/icons?i=py,cpp,html,css,js,blender,qt,SQL&theme=light)
 
 ### Was ich gerade mache 
 - Webseiten gestalten und programmieren mit HTML, CSS und JavaScript

@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi ich bin Lisa :>
 
-<!--
-**lisash22-sketch/lisash22-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich studiere **Media Engineering** an der TH Nürnberg und verbinde Technik mit Gestaltung: Webentwicklung, UX/UI und 3D
 
-Here are some ideas to get you started:
+### Aktuell suche ich
+- eine **Werkstudentenstelle** mit 15-20 Stunden pro Woche im Raum Nürnberg/Erlangen/Fürth/Regensburg/München
+- ab **Oktober 2027** ein **Pflichtpraktikum** (20 Wochen)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+![Skills](https://skillicons.dev/icons?i=py,cpp,html,css,js,blender,qt&theme=light)
+
+### Was ich gerade mache 
+- Webseiten gestalten und programmieren mit HTML, CSS und JavaScript
+- Im Team am Projekt "Inside a Mashine"
+
+### Projekte
+-[Portfolio-Website]
+
+### Kontakt 
+[lisa.sh22@icloud.com]
